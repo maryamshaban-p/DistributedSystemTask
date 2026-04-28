@@ -32,9 +32,9 @@ the Server1 Folder in laptop 2
 
 the Server Folder in laptop 3
 
-
-
-
+in Client Change the ip address with laptop 2 and laptop 3
+in Server1 Change to its ip address 
+in Serve2 Change to its ip address 
 
 open cmd in the folder that has the files 
 
